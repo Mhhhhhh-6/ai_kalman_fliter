@@ -1,0 +1,30 @@
+# MATLAB临时文件
+*.asv
+*.m~
+
+# MATLAB自动保存文件
+*.autosave
+
+# 编译文件
+*.mex*
+*.p
+
+# 日志文件
+*.log
+
+# 数据文件（可选）
+*.mat
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+
+# IDE配置文件
+.vscode/
+.idea/
+*.sublime-*
+
+# 备份文件
+*~
+*.bak
+*.swp
